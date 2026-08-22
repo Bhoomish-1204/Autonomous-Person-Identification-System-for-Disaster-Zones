@@ -455,9 +455,10 @@ The complete **RGB–Thermal–Ultrasonic autonomous person-identification syste
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Author's
 
 **Bhoomish S**
+**Sudarshan Reddy B**
 
 B.E./B.Tech
 Amrita Vishwa Vidyapeetham, Chennai Campus
